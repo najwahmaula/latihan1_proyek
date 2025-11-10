@@ -1,0 +1,69 @@
+---LAPORAN FILE SISTEM---
+=========================
+
+Jumlah File di Setiap Folder : 
+5
+
+Ukuran Total Direktori (dalam KB) : 
+24K	archives
+24K	documents
+4.0K	images
+24K	logs
+4.0K	organize_file.sh
+4.0K	report.sh
+4.0K	report.txt
+
+Daftar 3 File/Folder Pertama : 
+total 28K
+drwxrwxr-x 2 najwah najwah 4.0K Nov 10 10:09 archives
+drwxrwxr-x 2 najwah najwah 4.0K Nov 10 10:09 documents
+
+Jumlah Total Baris Semua File Documents : 
+5
+
+Jumlah Baris Teks Semua File Images : 
+
+Jumlah Baris Teks Semua File Archives : 
+25
+
+Jumlah Baris Teks Semua File Logs : 
+5
+
+Laporan dibuat Pada : Mon Nov 10 10:44:17 AM WITA 2025
+
+---Laporan Selesai dibuat!---
+---LAPORAN FILE SISTEM---
+=========================
+
+Jumlah File di Setiap Folder : 
+5
+
+Ukuran Total Direktori (dalam KB) : 
+24K	archives
+24K	documents
+4.0K	images
+24K	logs
+4.0K	organize_file.sh
+4.0K	report.sh
+4.0K	report.tx
+4.0K	report.txt
+
+Daftar 3 File/Folder Pertama : 
+total 32K
+drwxrwxr-x 2 najwah najwah 4.0K Nov 10 10:09 archives
+drwxrwxr-x 2 najwah najwah 4.0K Nov 10 10:09 documents
+
+Jumlah Total Baris Semua File Documents : 
+5
+
+Jumlah Baris Teks Semua File Images : 
+
+Jumlah Baris Teks Semua File Archives : 
+25
+
+Jumlah Baris Teks Semua File Logs : 
+5
+
+Laporan dibuat Pada : Mon Nov 10 10:44:33 AM WITA 2025
+
+---Laporan Selesai dibuat!---
